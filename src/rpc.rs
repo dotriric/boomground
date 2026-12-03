@@ -18,7 +18,7 @@ use crate::net::client::Lobby;
 use crate::world::VoxelWorld;
 
 /// Identifiant de l'application Discord.
-const APP_ID: &str = "1559210621566713896";
+const APP_ID: &str = "1578023961399402496";
 /// Clé de l'image dans les ressources de l'application Discord.
 const LOGO: &str = "bg_logo";
 
